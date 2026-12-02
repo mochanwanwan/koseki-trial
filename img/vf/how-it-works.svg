@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-labelledby="t d">
+  <title id="t">How Village Finder works</title>
+  <desc id="d">Three steps. 1: You send your immigrant ancestor's name, roughly when he or she arrived, and where. 2: We find the record that names the home village, for example an arrival list of 1912 that reads "Nagaiwaya, Nishitomiku mura, Oita ken". 3: You receive the village in English and Japanese (長岩屋, 西都甲村, 大分県), where it is today, and which city hall keeps the old koseki.</desc>
+  <defs>
+    <style>
+      .card{fill:#ffffff;stroke:#d8d1c3;stroke-width:1.5}
+      .num{fill:#1e50a2}
+      .numt{font-family:Inter,Arial,sans-serif;font-weight:700;fill:#fff}
+      .h{font-family:'Source Serif 4',Georgia,serif;font-weight:600;fill:#1f1c17}
+      .b{font-family:Inter,Arial,sans-serif;fill:#4a443a}
+      .hand{font-family:'Bradley Hand','Segoe Script','Comic Sans MS',cursive;fill:#23356b}
+      .jp{font-family:'Noto Serif JP','Hiragino Mincho ProN',serif;fill:#1f1c17}
+      .arrow{fill:#1e50a2}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1000" height="300" fill="#f6f2ea" rx="8"/>
+
+  <!-- 1 -->
+  <rect class="card" x="20" y="24" width="290" height="252" rx="10"/>
+  <circle class="num" cx="52" cy="58" r="18"/><text class="numt" x="52" y="64" text-anchor="middle" font-size="18">1</text>
+  <text class="h" x="80" y="65" font-size="21">You send a name</text>
+  <text class="b" x="40" y="108" font-size="15">Your immigrant ancestor's name,</text>
+  <text class="b" x="40" y="130" font-size="15">roughly when he or she arrived,</text>
+  <text class="b" x="40" y="152" font-size="15">and where: Hawaii, the US</text>
+  <text class="b" x="40" y="174" font-size="15">mainland or Canada.</text>
+  <rect x="40" y="198" width="250" height="56" rx="6" fill="#f6f2ea"/>
+  <text class="hand" x="54" y="222" font-size="17">Ando Kisaburo</text>
+  <text class="hand" x="54" y="245" font-size="17">came about 1905 · Hawaii</text>
+
+  <polygon class="arrow" points="318,140 338,150 318,160"/>
+
+  <!-- 2 -->
+  <rect class="card" x="355" y="24" width="290" height="252" rx="10"/>
+  <circle class="num" cx="387" cy="58" r="18"/><text class="numt" x="387" y="64" text-anchor="middle" font-size="18">2</text>
+  <text class="h" x="415" y="65" font-size="21">We find the record</text>
+  <text class="b" x="375" y="108" font-size="15">An arrival list, a directory</text>
+  <text class="b" x="375" y="130" font-size="15">or another record that names</text>
+  <text class="b" x="375" y="152" font-size="15">the home village. You pay</text>
+  <text class="b" x="375" y="174" font-size="15">only if we find it.</text>
+  <rect x="375" y="198" width="250" height="56" rx="6" fill="#f6f2ea"/>
+  <text class="hand" x="389" y="222" font-size="16">Nagaiwaya, Nishitomiku</text>
+  <text class="hand" x="389" y="245" font-size="16">mura, Oita ken (1912)</text>
+
+  <polygon class="arrow" points="653,140 673,150 653,160"/>
+
+  <!-- 3 -->
+  <rect class="card" x="690" y="24" width="290" height="252" rx="10"/>
+  <circle class="num" cx="722" cy="58" r="18"/><text class="numt" x="722" y="64" text-anchor="middle" font-size="18">3</text>
+  <text class="h" x="750" y="65" font-size="21">You get the village</text>
+  <text class="b" x="710" y="108" font-size="15">In English and in Japanese,</text>
+  <text class="b" x="710" y="130" font-size="15">where it is today, and which</text>
+  <text class="b" x="710" y="152" font-size="15">city hall keeps the old koseki.</text>
+  <rect x="710" y="180" width="250" height="74" rx="6" fill="#f6f2ea"/>
+  <text class="jp" x="724" y="208" font-size="19">大分県 西都甲村 長岩屋</text>
+  <text class="b" x="724" y="230" font-size="14">Today: Bungo-Takada City</text>
+  <text class="b" x="724" y="248" font-size="14">Koseki: Bungo-Takada City Hall</text>
+</svg>
